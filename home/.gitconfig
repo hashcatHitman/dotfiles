@@ -4,29 +4,29 @@
 
 [user]
     # Do not guess my name or email.
-	useConfigOnly = true
+    useConfigOnly = true
 
 # If this is a Tor Project repo, use the appropriate include file.
 [includeIf "hasconfig:remote.*.url:git@gitlab.torproject.org:*/**"]
-	path = ~/.config/includes/git/gitlab.torproject.org.gitconfig
+    path = ~/.config/includes/git/gitlab.torproject.org.gitconfig
 
 # If this is a GitHub repo, use the appropriate include file.
 [includeIf "hasconfig:remote.*.url:git@hashcatHitman.github.com:*/**"]
-	path = ~/.config/includes/git/hashcatHitman.github.com.gitconfig
+    path = ~/.config/includes/git/hashcatHitman.github.com.gitconfig
 
 # If this is a dummy repo (localhost), use the GitHub include file.
 [includeIf "hasconfig:remote.*.url:localhost"]
-	path = ~/.config/includes/git/hashcatHitman.github.com.gitconfig
+    path = ~/.config/includes/git/hashcatHitman.github.com.gitconfig
 
 [alias]
     # List aliases.
-	aliases = config --get-regexp alias
+    aliases = config --get-regexp alias
 
     # Automatically stash before rebase and apply after.
-	rb = rebase --autostash
+    rb = rebase --autostash
 
     # Force-push, but make sure you don't overwrite new changes on the remote.
-	pf = push --force-with-lease --force-if-includes
+    pf = push --force-with-lease --force-if-includes
 
     # If you alias `git='TZ=UTC0 git'` in `.bashrc`, for example, this will set
     # the timezone of every author date and commit date of every commit to UTC0,
@@ -64,34 +64,34 @@
 
 [branch]
     # Setup rebase instead of merge for new branches on pull.
-	autoSetupRebase = always
+    autoSetupRebase = always
 
 [commit]
     # Strip leading and trailing empty lines, trailing whitespace, commentary
     # and collapse consecutive empty lines.
-	cleanup = strip
+    cleanup = strip
 
     # Sign commits. I use an SSH key instead of GPG.
-	gpgSign = true
+    gpgSign = true
 
 [core]
     # Always use lf. I have always hated crlf.
-	eol = lf
+    eol = lf
 
     # Reject irreversible EOL conversions.
-	safecrlf = true
+    safecrlf = true
 
     # I do not want crlf.
-	autocrlf = false
+    autocrlf = false
 
     # Helix editor. https://helix-editor.com/
-	editor = hx
+    editor = hx
 
     # This is true by default.
-	logAllRefUpdates = true
+    logAllRefUpdates = true
 
     # Paths to ignore are kept in the global gitignore.
-	excludesfile = ~/.excludes.gitignore
+    excludesfile = ~/.excludes.gitignore
 
     # Protect changes from unclean system shutdowns
     fsync = all
@@ -114,57 +114,57 @@
 
 [tag]
     # Sign tags.
-	forceSignAnnotated = true
-	gpgSign = true
+    forceSignAnnotated = true
+    gpgSign = true
 
 [gpg]
     # Sign with an SSH key.
-	format = ssh
+    format = ssh
 
 [gpg.ssh]
-	# Recognized signatures.
-	allowedSignersFile = ~/.ssh/allowed_signers
+    # Recognized signatures.
+    allowedSignersFile = ~/.ssh/allowed_signers
 
 [filter "lfs"]
-	clean = git-lfs clean -- %f
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
-	required = true
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    process = git-lfs filter-process
+    required = true
 
 [init]
     # Shorter and nicer. Modern default.
-	defaultBranch = main
+    defaultBranch = main
 
     # I want to use `sha256`, but GitHub doesn't support it yet.
-	defaultObjectFormat = sha1
+    defaultObjectFormat = sha1
 
 [log]
     # I want to see signatures on commits.
-	showSignature = true
+    showSignature = true
 
     # Show full ref decorations
     decorate = full
 
 [merge]
     # I hate merge commits. Linear history is much nicer IMO.
-	ff = only
+    ff = only
 
 [protocol]
     # Only use SSH to connect.
- 	allow = never
+    allow = never
 
 [protocol.ssh]
     # Only use SSH to connect.
-	allow = always
+    allow = always
 
 [pull]
     # I hate merge commits. Linear history is much nicer IMO.
-	ff = only
-	rebase = true
+    ff = only
+    rebase = true
 
 [push]
     # I want to set this to `true`, but GitHub doesn't support it yet.
-	gpgSign = if-asked
+    gpgSign = if-asked
 
 [rebase]
     # Do not allow accidental commit loss. Require explicit "drop".
@@ -176,12 +176,12 @@
 
 # Replace HTTPS repository links with their SSH counterparts.
 [url "ssh://git@gitlab.torproject.org/"]
-insteadOf = https://gitlab.torproject.org/
+    insteadOf = https://gitlab.torproject.org/
 
 # Replace HTTPS repository links with their SSH counterparts.
 [url "ssh://git@hashcatHitman.github.com/"]
-insteadOf = https://github.com/
+    insteadOf = https://github.com/
 
 # Fix cargo-audit (only works over HTTPS)
 [includeIf "gitdir:~/.cargo/advisory-db/"]
-	path = ~/.config/includes/git/cargo_audit_advisory_db.gitconfig
+    path = ~/.config/includes/git/cargo_audit_advisory_db.gitconfig
