@@ -17,9 +17,7 @@ I'm happy to hear your ideas.
 
 [Bash status]: https://github.com/hashcatHitman/dotfiles/actions/workflows/bash.yml/badge.svg
 [Bash workflow]: https://github.com/hashcatHitman/dotfiles/actions/workflows/bash.yml
-
 [Zizmor status]: https://github.com/hashcatHitman/dotfiles/actions/workflows/zizmor.yml/badge.svg
 [Zizmor workflow]: https://github.com/hashcatHitman/dotfiles/actions/workflows/zizmor.yml
-
 [REUSE status]: https://github.com/hashcatHitman/dotfiles/actions/workflows/reuse.yml/badge.svg
-[REUSE workflow]:https://github.com/hashcatHitman/dotfiles/actions/workflows/reuse.yml
+[REUSE workflow]: https://github.com/hashcatHitman/dotfiles/actions/workflows/reuse.yml
