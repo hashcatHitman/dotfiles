@@ -154,7 +154,6 @@
   "python.languageServer": "None",
   "redhat.telemetry.enabled": false,
   "ruff.lineLength": 80,
-  "ruff.nativeServer": "auto",
   "rust-analyzer.assist.preferSelf": true,
   "rust-analyzer.assist.termSearch.borrowcheck": true,
   "rust-analyzer.assist.termSearch.fuel": 18000,
