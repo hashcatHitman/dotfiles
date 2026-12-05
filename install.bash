@@ -49,6 +49,9 @@ ln -sv ~/.dotfiles/home/.config/kwinrc ~/.config/
 ln -sv ~/.dotfiles/home/.config/kdeglobals ~/.config/
 ln -sv ~/.dotfiles/home/.config/kcminputrc ~/.config/
 
+# Files in `~/.config/biome`
+ln -sv ~/.dotfiles/home/.config/biome/biome_common.jsonc ~/.config/biome/biome.jsonc
+
 # Files in `~/.config/VSCodium/User`
 ln -sv ~/.dotfiles/home/.config/VSCodium/User/settings.json ~/.config/VSCodium/User/
 

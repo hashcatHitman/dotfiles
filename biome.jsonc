@@ -1,0 +1,78 @@
+// SPDX-FileCopyrightText: © 2026 hashcatHitman
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "files": {
+    "ignoreUnknown": false,
+    "includes": [
+      // This contains files that cause a stack overflow.
+      "!home/.config/helix/runtime/**/*"
+    ]
+  },
+  "vcs": {"enabled": true, "clientKind": "git", "useIgnoreFile": true},
+  "extends": ["home/.config/biome/biome_common.jsonc"],
+  "overrides": [
+    {
+      // Despite using `.json`, this is a JSONC file.
+      "includes": ["home/.config/VSCodium/User/settings.json"],
+      "json": {
+        "parser": {
+          "allowComments": true,
+          "allowTrailingCommas": false
+        }
+      }
+    },
+    {
+      "includes": ["home/.config/gtk-{2,3,4}.0/**/*.css"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noUnknownPseudoClass": {
+              "level": "on",
+              "options": {
+                "ignore": [
+                  // I assume that this is valid for GTK purposes.
+                  "backdrop"
+                ]
+              }
+            },
+            "noUnknownTypeSelector": {
+              // I can't specify exact names to ignore here, but I assume that
+              // these are actually valid for GTK purposes.
+              "level": "off",
+              "options": {}
+            }
+          },
+          "suspicious": {
+            "noUnknownAtRules": {
+              "level": "on",
+              "options": {
+                "ignore": [
+                  // I assume that this is valid for GTK purposes.
+                  "define-color"
+                ]
+              }
+            }
+          },
+          "style": {
+            // For now, I'm leaving things as they are.
+            "noDescendingSpecificity": "off"
+          }
+        }
+      },
+      "formatter": {
+        // For now, I'm leaving things as they are.
+        "enabled": false
+      }
+    },
+    {
+      "includes": ["LICENSE-APACHE.md", "LICENSE-MIT.md"],
+      "formatter": {
+        // For now, I think it is best to leave these files as they are.
+        "enabled": false
+      }
+    }
+  ]
+}

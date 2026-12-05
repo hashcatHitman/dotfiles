@@ -1,0 +1,105 @@
+// SPDX-FileCopyrightText: © 2026 hashcatHitman
+//
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
+  "files": {
+    "ignoreUnknown": false,
+    "includes": ["**"]
+  },
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    // Set to false because this is resolved relative to the config file.
+    "useIgnoreFile": false
+  },
+  "linter": {
+    "enabled": true,
+    "domains": {
+      "project": "recommended",
+      "test": "recommended",
+      "types": "recommended"
+    },
+    "rules": {
+      "preset": "recommended",
+      "a11y": "on",
+      "complexity": "on",
+      "correctness": "on",
+      "nursery": {
+        // I don't understand this yet.
+        "useLayeredStyles": "off"
+      },
+      "performance": "on",
+      "security": "on",
+      "style": {
+        "preset": "all",
+        // Not helpful. Only ever a problem with machine-generated files or
+        // things like SVGs. The SVG is whatever size it is.
+        "noExcessiveLinesPerFile": "off"
+      },
+      "suspicious": {
+        "preset": "all",
+        "useBaseline": {
+          "level": "on",
+          "options": {
+            // I need at least 2025 currently for my projects. TBD: Give each
+            // project a separate config and remove/change this.
+            "available": 2025
+          }
+        }
+      }
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "preset": "recommended",
+      "source": {"organizeImports": "on"}
+    }
+  },
+  "formatter": {
+    "enabled": true,
+    "formatWithErrors": false,
+    "indentStyle": "space",
+    "indentWidth": 4,
+    "lineEnding": "lf",
+    "lineWidth": 80,
+    "attributePosition": "auto",
+    "bracketSameLine": false,
+    "bracketSpacing": false,
+    "expand": "auto"
+  },
+  "javascript": {
+    "formatter": {
+      "jsxQuoteStyle": "double",
+      "quoteProperties": "asNeeded",
+      "trailingCommas": "none",
+      "semicolons": "asNeeded",
+      "arrowParentheses": "always",
+      "bracketSameLine": false,
+      "quoteStyle": "double",
+      "attributePosition": "auto",
+      "bracketSpacing": false,
+      "lineWidth": 120
+    }
+  },
+  "yaml": {"formatter": {"indentWidth": 2}},
+  "json": {"formatter": {"indentWidth": 2}},
+  "html": {
+    "formatter": {
+      "enabled": false,
+      "indentScriptAndStyle": false,
+      // See: https://github.com/validator/validator/wiki/Markup-%C2%BB-Void-elements
+      "selfCloseVoidElements": "never",
+      "lineWidth": 120,
+      "indentWidth": 2
+    },
+    "experimentalFullSupportEnabled": true
+  },
+  "css": {"formatter": {"lineWidth": 120}},
+  "markdown": {
+    "parser": {"frontmatter": true},
+    "formatter": {"formatEmbeds": true}
+  }
+}
