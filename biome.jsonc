@@ -7,8 +7,9 @@
   "files": {
     "ignoreUnknown": false,
     "includes": [
-      // This contains files that cause a stack overflow.
-      "!home/.config/helix/runtime/**/*"
+      // This contains files that cause a stack overflow, and the symlink breaks
+      // CI.
+      "!!home/.config/helix/runtime/**/*"
     ]
   },
   "vcs": {"enabled": true, "clientKind": "git", "useIgnoreFile": true},

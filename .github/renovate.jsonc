@@ -30,11 +30,6 @@
     {
       "matchFileNames": [".github/**"],
       "semanticCommitType": "ops"
-    },
-    {
-      "matchFileNames": ["package.json", "package-lock.json"],
-      "matchDepNames": ["prettier"],
-      "semanticCommitType": "ops"
     }
   ]
 }

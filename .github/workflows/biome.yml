@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 
-name: YAML
+name: Biome
 
 on:
   push:
@@ -22,17 +22,15 @@ defaults:
     shell: bash
 
 jobs:
-  format:
-    name: Check formatting
+  biome:
+    name: Lint & Check Formatting
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Set `bash` options
-        run: shopt -s dotglob globskipdots globstar
-      - name: Install Prettier
-        run: npm ci
-      - name: Run Prettier
-        run: ./node_modules/.bin/prettier --no-error-on-unmatched-pattern --check **/*.{yaml,yml}
+      - name: Setup Biome
+        uses: biomejs/setup-biome@4c91541eaada48f67d7dbd7833600ce162b68f51 # v2.7.1
+      - name: Run Biome
+        run: biome ci --error-on-warnings --colors=force .
