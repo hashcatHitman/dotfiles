@@ -11,6 +11,10 @@
     ":rebaseStalePrs",
     ":enableVulnerabilityAlerts"
   ],
+  "addLabels": ["dependencies"],
+  "vulnerabilityAlerts": {
+    "addLabels": ["security"]
+  },
   "prHourlyLimit": 0,
   "commitBodyTable": true,
   "commitMessageAction": "Bump",
@@ -21,7 +25,14 @@
     {
       "matchManagers": ["github-actions"],
       // Something is forcing the top-level to not apply to GHA, but this works.
-      "commitMessageTopic": "`{{depName}}`"
+      "commitMessageTopic": "`{{depName}}`",
+      "addLabels": ["github-actions"]
+    },
+    {
+      "matchManagers": ["cargo"],
+      // Something is forcing the top-level to not apply to GHA, but this works.
+      "commitMessageTopic": "`{{depName}}`",
+      "addLabels": ["rust"]
     },
     {
       "matchDepTypes": ["devDependencies", "dev-dependencies", "dev"],
