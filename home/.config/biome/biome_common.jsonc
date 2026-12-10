@@ -100,6 +100,6 @@
   "css": {"formatter": {"lineWidth": 120}},
   "markdown": {
     "parser": {"frontmatter": true},
-    "formatter": {"formatEmbeds": true}
+    "formatter": {"formatEmbeds": true, "indentWidth": 2}
   }
 }
