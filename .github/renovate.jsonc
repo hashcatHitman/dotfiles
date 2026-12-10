@@ -29,7 +29,7 @@
     },
     {
       "matchFileNames": [".github/**"],
-      "semanticCommitType": "ops"
+      "semanticCommitType": "ci"
     }
   ]
 }
