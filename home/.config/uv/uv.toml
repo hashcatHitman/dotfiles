@@ -10,6 +10,19 @@
 # - uv tool install <tool>
 exclude-newer = "14 days"
 
-# Two week cooldown on pip commands (?)
+# Do not use prerelease versions of dependencies.
+prerelease = "disallow"
+
+# Do not use the system installation of Python.
+python-preference = "only-managed"
+
+# Require hashes for all build dependencies.
+require-build-hashes = true
+
+[audit]
+# Run an automatic malware check during sync operations.
+malware-check = true
+
 [pip]
+# Two week cooldown on pip commands (?)
 exclude-newer = "14 days"
