@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: © 2026 hashcatHitman
+#
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+[analysis]
+respect-type-ignore-comments = false
+return-type-inference = "never"
+strict-equality-semantics = true
+strict-generic-narrowing = true
+
+[rules]
+all = "warn"
+blanket-ignore-comment = "error"
+dynamic-function-decorator-return = "error"
+missing-type-argument = "error"
+unsound-assignment = "error"
+unsound-return = "error"
+unsound-yield = "error"

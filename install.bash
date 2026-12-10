@@ -38,6 +38,7 @@ ln -sv ~/.dotfiles/home/.config/fend/ ~/.config/
 ln -sv ~/.dotfiles/home/.config/CrabFetch/ ~/.config/
 ln -sv ~/.dotfiles/home/.config/rusty-rain/ ~/.config/
 ln -sv ~/.dotfiles/home/.config/ruff/ ~/.config/
+ln -sv ~/.dotfiles/home/.config/ty/ ~/.config/
 
 # Files in `~/.config`
 ln -sv ~/.dotfiles/home/.config/Trolltech.conf ~/.config/
