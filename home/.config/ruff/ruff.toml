@@ -1,0 +1,69 @@
+# SPDX-FileCopyrightText: © 2026 hashcatHitman
+#
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+
+cache-dir = "~/.cache/ruff"
+indent-width = 4
+line-length = 80
+
+[format]
+docstring-code-format = true
+indent-style = "space"
+line-ending = "lf"
+skip-magic-trailing-comma = true
+
+[lint]
+preview = true
+extend-select = [
+    "correctness",
+    "suspicious",
+    "complexity",
+    "performance",
+    "style",
+    "security",
+    "formatting",
+    "pedantic",
+    "RUF",
+    "NPY",
+    "ANN",
+    "PYI",
+    "blanket-type-ignore",
+    "single-line-implicit-string-concatenation",
+]
+ignore = [
+    "undocumented-public-module",
+    "undocumented-public-class",
+    "undocumented-public-method",
+    "undocumented-public-function",
+    "undocumented-public-package",
+    "undocumented-magic-method",
+    "undocumented-public-nested-class",
+    "undocumented-public-init",
+    "undocumented-param",
+    "missing-copyright-notice",
+    "missing-todo-author",
+    "missing-todo-link",
+    "missing-todo-colon",
+    "missing-todo-description",
+    "missing-space-after-todo-colon",
+    "docstring-missing-returns",
+    "docstring-missing-yields",
+    "docstring-missing-exception",
+    "missing-blank-line-after-summary",
+    "missing-trailing-period",
+    "missing-new-line-after-section-name",
+    "missing-dashed-underline-after-section",
+    "missing-section-underline-after-name",
+    "missing-blank-line-after-last-section",
+    "missing-terminal-punctuation",
+    "missing-section-name-colon",
+    "multi-line-summary-first-line",
+    "non-imperative-mood",
+    "missing-trailing-comma",
+    "line-too-long",
+    "too-many-locals",
+    "too-many-statements",
+    "commented-out-code",
+    "line-contains-todo",
+    "unnecessary-multiline-docstring",
+]
