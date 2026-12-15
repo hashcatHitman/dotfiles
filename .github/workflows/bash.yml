@@ -29,7 +29,7 @@ jobs:
       # Dependabot doesn't suppport updating this yet.
       # See: https://github.com/dependabot/dependabot-core/issues/5819
       # To update manually, check: https://hub.docker.com/r/mvdan/shfmt/tags
-      image: mvdan/shfmt:v3.14.1-alpine@sha256:c7a0dfa73dfea80e9d9e185c655b44759eea2df85dec142295bcc0bb600c6266
+      image: mvdan/shfmt:v3.15.0-alpine@sha256:101447230da2975c23fb57e8d047836af6e05b6cb31bd4adf0112aa0a617ea6f
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
